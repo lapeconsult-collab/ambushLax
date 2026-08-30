@@ -1,0 +1,264 @@
+:root {
+  --orange:#f35b1c;
+  --orange-dark:#c84512;
+  --charcoal:#2f3439;
+  --ink:#1f252a;
+  --muted:#66707a;
+  --paper:#fff;
+  --line:#e5e8eb;
+  --soft:#f5f6f7;
+  --warm:#fff3ed;
+  --max:1120px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--charcoal);color:var(--ink);font-family:Arial,Helvetica,sans-serif;line-height:1.55;-webkit-font-smoothing:antialiased}
+a{color:var(--orange);text-underline-offset:3px}
+a:hover{color:var(--orange-dark)}
+.site-header{position:sticky;top:0;z-index:20;background:var(--orange);box-shadow:0 2px 10px rgba(0,0,0,.18)}
+.header-inner{max-width:var(--max);margin:auto;min-height:76px;display:flex;align-items:stretch;justify-content:space-between;padding:0 22px;gap:24px}
+.brand{display:flex;align-items:stretch;color:white;text-decoration:none;min-width:0}
+.logo-wrap{background:white;width:78px;display:flex;align-items:center;justify-content:center;padding:8px 11px;margin-right:18px}
+.logo-wrap img{width:56px;height:auto;display:block}
+.brand-copy{display:flex;flex-direction:column;justify-content:center;min-width:0}
+.brand-copy strong{font-size:23px;line-height:1.15;letter-spacing:.01em}
+.brand-copy span{font-size:14px;margin-top:5px;opacity:.95}
+.signup-menu{position:relative;align-self:center}
+.signup-menu summary{list-style:none;background:#17191b;color:white;border-radius:4px;padding:11px 22px;font-weight:700;letter-spacing:.03em;cursor:pointer;box-shadow:0 2px 6px rgba(0,0,0,.18)}
+.signup-menu summary::-webkit-details-marker{display:none}
+.signup-menu[open] summary{background:#000}
+.signup-menu nav{position:absolute;right:0;top:calc(100% + 9px);width:285px;background:white;border:1px solid var(--line);border-radius:6px;padding:8px;box-shadow:0 12px 30px rgba(0,0,0,.22)}
+.signup-menu nav a{display:block;padding:11px 12px;text-decoration:none;border-radius:4px;font-weight:700;color:var(--orange)}
+.signup-menu nav a:hover{background:var(--warm);color:var(--orange-dark)}
+main{padding:0 20px 42px}
+.content-card{max-width:var(--max);margin:auto;background:var(--paper);border-radius:10px;box-shadow:0 5px 24px rgba(0,0,0,.28);overflow:hidden}
+.jump-links{display:flex;justify-content:center;align-items:center;gap:0;border-bottom:0;background:#fff;padding:0 18px}
+.jump-links a{position:relative;padding:16px 14px;color:var(--orange);font-weight:700;text-decoration:none;text-align:center}
+.jump-links a+a{border-left:0;margin-left:8px;padding-left:23px}
+.jump-links a+a::before{content:"";position:absolute;left:0;top:50%;width:1px;height:26px;background:#2f3439;transform:translateY(-50%)}
+.jump-links a:hover{background:transparent;color:var(--orange-dark)}
+.intro-copy{padding:55px 64px 40px;max-width:930px}
+.eyebrow{font-size:12px;font-weight:800;letter-spacing:.16em;color:var(--ink);margin:0 0 12px;text-transform:uppercase}
+h1{font-size:46px;line-height:1.08;margin:0 0 8px;letter-spacing:-.03em}
+.lead{font-size:23px;margin:0 0 22px;color:var(--muted)}
+.hero-image{margin:0;height:490px;overflow:hidden;background:#ddd}
+.hero-image img{width:100%;height:100%;object-fit:cover;object-position:center 45%;display:block}
+.section-block{padding:48px 64px;border-top:1px solid var(--line);scroll-margin-top:100px}
+.section-heading{display:flex;align-items:flex-start;gap:0;margin-bottom:24px}
+.section-heading.compact{margin-bottom:18px}
+.section-number{width:38px;height:38px;flex:0 0 38px;border-radius:50%;background:var(--orange);color:white;display:grid;place-items:center;font-weight:800;font-size:13px;margin-top:2px}
+h2{font-size:29px;line-height:1.16;margin:0;letter-spacing:-.015em}
+h2 small{font-size:16px;color:var(--muted);font-weight:500;letter-spacing:0}
+h3{font-size:20px;margin:0 0 10px}
+p{margin:0 0 18px}
+.text-link{display:inline-flex;align-items:center;background:var(--orange);color:white;text-decoration:none;font-weight:800;padding:11px 15px;border-radius:4px}
+.text-link:hover{background:var(--orange-dark);color:white}
+.note{background:var(--warm);border-left:4px solid var(--orange);padding:14px 16px}
+.event-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:24px 0}
+.event-list p{background:var(--soft);padding:16px;border-radius:6px;margin:0}
+.program-feature-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(320px,.95fr);gap:46px;align-items:center}
+.program-feature-copy{min-width:0}
+.program-feature-image{margin:0;border-radius:8px;overflow:hidden;background:var(--soft);align-self:stretch;min-height:390px}
+.program-feature-image img{width:100%;height:100%;min-height:390px;object-fit:cover;object-position:center 58%;display:block}
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:54px}
+.contact-person{margin:0}
+.contact-person a{font-weight:700}
+.contact-person span{font-size:12px;color:var(--muted)}
+.donation-block{background:var(--warm)}
+.location-grid{display:grid;grid-template-columns:1fr 420px;gap:50px;align-items:center}
+.field-image{margin:0;background:#111;border-radius:8px;overflow:hidden}
+.field-image img{width:100%;height:auto;display:block}
+.split-footer{display:grid;grid-template-columns:1fr 1fr;gap:54px}
+.sponsor{border-left:1px solid var(--line);padding-left:54px}
+.sponsor img{max-width:330px;width:100%;height:auto;background:#f7f7f7;padding:10px;border-radius:6px}
+footer{max-width:var(--max);margin:0 auto;color:#d9dde0;display:flex;align-items:center;justify-content:center;gap:12px;padding:0 20px 38px;text-align:center;font-size:13px}
+footer img{width:38px;height:auto}
+@media (max-width:800px){
+  .site-header{position:relative}
+  .header-inner{padding:0;gap:0;flex-wrap:wrap;background:var(--orange)}
+  .brand{width:100%}
+  .logo-wrap{width:70px;margin-right:12px}
+  .brand-copy{padding:11px 10px 11px 0}
+  .brand-copy strong{font-size:18px}
+  .brand-copy span{font-size:12px}
+  .signup-menu{width:100%;padding:8px 12px 12px}
+  .signup-menu summary{text-align:center}
+  .signup-menu nav{position:static;width:100%;margin-top:8px;box-shadow:none}
+  main{padding:0 8px 28px}
+  .content-card{border-radius:7px}
+  .jump-links{overflow-x:auto;justify-content:flex-start}
+  .jump-links a{min-width:max-content;padding:13px 15px;font-size:13px}
+  .intro-copy,.section-block{padding:34px 24px}
+  h1{font-size:35px}
+  .lead{font-size:20px}
+  .hero-image{height:280px}
+  .program-feature-image,.program-feature-image img{min-height:0;height:360px}
+  .program-feature-grid,.two-col,.location-grid,.split-footer{grid-template-columns:1fr;gap:28px}
+  .event-list{grid-template-columns:1fr}
+  .sponsor{border-left:0;border-top:1px solid var(--line);padding-left:0;padding-top:28px}
+}
+@media (max-width:480px){
+  .brand-copy strong{font-size:16px}
+  .brand-copy span{display:none}
+  .logo-wrap{width:62px}
+  .intro-copy,.section-block{padding:28px 18px}
+  h1{font-size:31px}
+  h2{font-size:25px}
+  .section-heading{gap:0}
+}
+
+/* 2026-08-30 layout refinements */
+@media (min-width:801px){
+  .header-inner{padding-left:0;padding-right:0}
+}
+.intro-heading{padding-bottom:32px}
+.intro-statement{padding:38px 64px 28px}
+.intro-statement p{max-width:none;margin:0}
+.program-feature-image{display:flex;flex-direction:column;align-self:start;min-height:0}
+.program-feature-image img{height:auto;min-height:0;aspect-ratio:16/9;object-fit:cover;object-position:center 58%}
+.program-feature-image figcaption{padding:10px 2px 0;color:var(--muted);font-size:13px;font-style:italic;line-height:1.4;background:var(--paper)}
+@media (max-width:800px){
+  .intro-heading{padding-bottom:26px}
+  .intro-statement{padding:30px 24px 18px}
+  .program-feature-image img{height:auto;aspect-ratio:16/9}
+}
+@media (max-width:480px){
+  .intro-statement{padding:26px 18px 14px}
+}
+
+
+/* 2026-08-30 final spacing, image, divider, and footer refinements */
+main{padding:0 20px 0}
+.content-card{border-radius:0}
+.hero-image{height:390px;border-radius:0}
+.hero-image img{object-position:center 58%}
+
+/* Keep all content below the splash image and use consistent vertical rhythm. */
+.jump-links{border:0}
+.intro-copy{padding:64px 64px 0;max-width:930px}
+.intro-copy .lead{margin-bottom:0}
+.intro-statement{padding:48px 64px 0}
+.intro-statement p{margin:0}
+.section-block{padding:0 64px;border-top:0;margin-top:64px}
+.section-block:last-child{padding-bottom:64px}
+
+/* Remove decorative horizontal rules throughout the content. */
+.section-block,
+.sponsor{border-top:0}
+
+/* Show the complete 0475 photograph rather than forcing a landscape crop. */
+.program-feature-grid{align-items:start}
+.program-feature-image{overflow:visible;border-radius:0;align-self:start}
+.program-feature-image img{width:100%;height:auto;min-height:0;aspect-ratio:auto;object-fit:contain;object-position:center;display:block}
+.program-feature-image figcaption{padding:10px 2px 0}
+
+/* Footer sits directly beneath the white content frame. */
+footer{margin:16px auto 0;padding:0 20px 20px;color:#fff}
+footer p{margin:0}
+
+@media (max-width:800px){
+  main{padding:0 8px 0}
+  .content-card{border-radius:0}
+  .hero-image{height:280px}
+  .hero-image img{object-position:center 58%}
+  .intro-copy{padding:48px 24px 0}
+  .intro-statement{padding:48px 24px 0}
+  .section-block{padding:0 24px;margin-top:48px}
+  .section-block:last-child{padding-bottom:48px}
+  .program-feature-image img{height:auto;aspect-ratio:auto;object-fit:contain}
+  .sponsor{border-top:0;padding-top:0}
+  footer{margin-top:16px;padding-bottom:18px}
+}
+@media (max-width:480px){
+  .intro-copy{padding:40px 18px 0}
+  .intro-statement{padding:40px 18px 0}
+  .section-block{padding:0 18px;margin-top:40px}
+  .section-block:last-child{padding-bottom:40px}
+}
+
+/* 2026-08-30 final visual rhythm refinements */
+/* Use a tighter 32px rhythm between major content areas. */
+.intro-copy{padding-top:32px}
+.intro-statement{padding-top:32px}
+.section-block{margin-top:32px}
+.section-block:last-child{padding-bottom:32px}
+
+/* Give the donation band breathing room above and below its content. */
+.donation-block{padding-top:32px;padding-bottom:32px}
+
+/* Match the image corner treatment used by the map. */
+.program-feature-image img{border-radius:8px}
+
+/* Sponsor logo fills the available sponsor column; heading sits 8px above it. */
+.sponsor h2{margin-bottom:8px}
+.sponsor > a{display:block;width:100%}
+.sponsor img{display:block;width:100%;max-width:none}
+
+/* Only the bottom of the white content frame is rounded; hero stays flush to header. */
+.content-card{border-radius:0 0 8px 8px}
+
+/* Copyright sits close to the frame and aligns with its right edge. */
+footer{margin:8px auto 0;padding:0 20px 8px;justify-content:flex-end;text-align:right}
+
+@media (max-width:800px){
+  .intro-copy{padding-top:32px}
+  .intro-statement{padding-top:32px}
+  .section-block{margin-top:32px}
+  .section-block:last-child{padding-bottom:32px}
+  .donation-block{padding-top:32px;padding-bottom:32px}
+  .content-card{border-radius:0 0 8px 8px}
+  footer{margin-top:8px;padding-bottom:8px;justify-content:flex-end;text-align:right}
+}
+@media (max-width:480px){
+  .intro-copy{padding-top:32px}
+  .intro-statement{padding-top:32px}
+  .section-block{margin-top:32px}
+  .section-block:last-child{padding-bottom:32px}
+}
+
+/* 2026-08-30 final alignment + mobile navigation refinements */
+/* Give the page links a little more breathing room from the splash image. */
+.jump-links{padding-top:8px}
+
+/* Pull the content area 16px closer to the page links. */
+.intro-copy{padding-top:16px}
+
+/* Align Program Location copy with the top edge of the map. */
+.location-grid{align-items:start}
+
+/* Sponsor address is secondary information, not a primary program location. */
+.sponsor .sponsor-address{font-size:12px;line-height:1.4;margin-top:8px;color:var(--muted)}
+.sponsor .sponsor-address a{font-size:inherit}
+
+/* Copyright aligns with the left edge of the content frame. */
+footer{justify-content:flex-start;text-align:left}
+
+@media (max-width:800px){
+  /* Stack page-section links cleanly on small screens. */
+  .jump-links{display:flex;flex-direction:column;align-items:stretch;justify-content:flex-start;overflow:visible;padding:8px 18px 0}
+  .jump-links a{width:100%;min-width:0;padding:10px 0;text-align:left}
+  .jump-links a+a{margin-left:0;padding-left:0}
+  .jump-links a+a::before{display:none}
+
+  .intro-copy{padding-top:16px}
+  .location-grid{align-items:start}
+  footer{justify-content:flex-start;text-align:left}
+}
+
+/* 2026-08-30 anchor + mobile navigation refinement */
+/* Keep anchored event content comfortably below the fixed/sticky header. */
+#alumni{scroll-margin-top:180px}
+
+@media (max-width:800px){
+  /* Jump links are desktop-only; mobile users can scroll the shorter layout naturally. */
+  .jump-links{display:none !important}
+  .intro-copy{padding-top:24px}
+}
+
+
+/* Social sharing links */
+.social-links{display:flex;flex-wrap:wrap;gap:12px;margin-top:16px}
+.social-button{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:10px 14px;border:1px solid currentColor;border-radius:6px;color:var(--link);font-weight:700;text-decoration:none;transition:color .18s ease,background-color .18s ease,border-color .18s ease}
+.social-button svg{width:20px;height:20px;flex:0 0 20px;fill:currentColor}
+.social-button:hover,.social-button:focus-visible{color:var(--link-hover);text-decoration:none}
+@media (max-width:480px){.social-links{gap:8px}.social-button{flex:1 1 130px;justify-content:center}}
